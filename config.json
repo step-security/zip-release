@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "TheDoctor0/zip-release",
+    "synced_tag": "0.7.6",
+    "synced_commit": "b57d897cb5d60cb78b51a507f63fa184cfe35554",
+    "archived": false
+  }
+}
